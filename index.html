@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App </title>
+    <link rel="stylesheet" href="./index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+
+    <main class="main-container">
+        <header class="input-container">
+            <input type="text" placeholder="search city..." class="city-input">
+            <button class="search-btn">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </header>
+
+
+        <section class="weather-info" style="display: none;">
+            <div class="location-date-container">
+                <div class="location">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <h4 class="country-txt"> samarkand</h4>
+                </div>
+                <h5 class="current-date-txt reulary-txt"> wed, 07, AUG</h5>
+            </div>
+
+            <div class="weather-summary-container">
+                <img src="./assets/weather/clouds.svg" alt="" class="weather-summary-img">
+                <div class="weather-summary-info">
+                    <h1 class="temp-txt"> 30 &deg;C</h1>
+                    <h3 class="condition-txt"> Clouds</h3>
+                </div>
+            </div>
+
+            <div class="weather-conditions-container">
+                <div class="condition-item">
+                    <i class="fa-solid fa-droplet"> </i>
+                    <div class="condition-info">
+                        <h5 class="reualry-txt">humidity</h5>
+                        <h5 class="humidity-value-txt">55%</h5>
+                    </div>
+                </div>
+
+                <div class="condition-item">
+                    <i class="fa-solid fa-wind"></i>
+                    <div class="condition-info">
+                        <h5 class="reualry-txt">wind speed</h5>
+                        <h5 class="wind-value-txt">2 M/S</h5>
+                    </div>
+                </div>
+            </div>
+
+            <div class="forecast-items-container">
+                <div class="forecast-item">
+                    <h5 class="forecast-item-date reulary-txt">05 AUG </h5>
+                    <img src="./assets/weather/rain.svg" class="forecast-item-img">
+                    <h5 class="forecast-item-temp"> 30 &deg;C</h5>
+                </div>
+                <div class="forecast-item">
+                    <h5 class="forecast-item-date reulary-txt">05 AUG </h5>
+                    <img src="./assets/weather/rain.svg" class="forecast-item-img">
+                    <h5 class="forecast-item-temp"> 30 &deg;C</h5>
+                </div>
+                <div class="forecast-item">
+                    <h5 class="forecast-item-date reulary-txt">05 AUG </h5>
+                    <img src="./assets/weather/rain.svg" class="forecast-item-img">
+                    <h5 class="forecast-item-temp"> 30 &deg;C</h5>
+                </div>
+                <div class="forecast-item">
+                    <h5 class="forecast-item-date reulary-txt">05 AUG </h5>
+                    <img src="./assets/weather/rain.svg" class="forecast-item-img">
+                    <h5 class="forecast-item-temp"> 30 &deg;C</h5>
+                </div>
+                <div class="forecast-item">
+                    <h5 class="forecast-item-date reulary-txt">05 AUG </h5>
+                    <img src="./assets/weather/rain.svg" class="forecast-item-img">
+                    <h5 class="forecast-item-temp"> 30 &deg;C</h5>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="search-city section-message">
+            <img src="./assets/massege/search-city.png" alt="" >
+            <h1> search city</h1>
+            <h4 class="regulary-txt">
+                find your the weather conditions of the city
+            </h4>
+        </section>
+
+        <section class="not-found section-message" style="display: none;">
+            <img src="./assets/massege/not-found.png" alt="">
+            <h1> search city</h1>
+            <h4 class="regulary-txt">
+                find your the weather conditions of the city
+            </h4>
+        </section>
+    </main>
+
+
+    <script src="./index.js"></script>
+</body>
+
+</html>
