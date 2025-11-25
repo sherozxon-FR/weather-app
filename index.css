@@ -28,8 +28,8 @@ body::before {
 
 .main-container {
     width: 400px;
-    height: 600px;
-
+    height: auto;
+    border: 2px solid white;
     border-radius: 12px;
     z-index: 1;
     background: linear-gradient(to top,
@@ -167,7 +167,7 @@ body::before {
 
 }
 
-.forecast-item:hover{
+.forecast-item:hover {
     background-color: rgba(231, 226, 226, 0.1);
 }
 
@@ -176,16 +176,37 @@ body::before {
     height: 40px;
 }
 
-.section-message{
+.section-message {
     display: flex;
     flex-direction: column;
+    justify-content: space-between;
     align-items: center;
     text-align: center;
     gap: 10px;
-    margin-top: 60px;
+    width: 100%;
+    /* border: 2px  solid white; */
+    padding: 20px;
+    overflow: hidden;
+
 }
-.section-message img{
+
+.section-message h1 {
+    font-size: 2rem;
+}
+
+.section-message > .not-found-img{
+    margin: 0 auto;
+    object-fit: cover;  
+    width: 90%;
+    height: 200px;  
+    width: fit-content; 
+    padding-bottom: 20px;
+
+    /* border: 1px  solid red; */
+}
+
+.section-message img {
     height: 260px;
     width: fit-content;
-    
+
 }
